@@ -107,6 +107,48 @@ const defaultSongs = [
     url: "arizu/music/MONTAGEM-HIKARI_009_vbr.mp3",
     cover: "arizu/music/ringoon79 _ りんごーん🍎 1111 .jpg"
   },
+  {
+    type: "audio",
+    name: " MONTAGEM-HIKARI-JUMPSTYLE-SUPER-SLOWED ",
+    platform: "ARIZ MUSIC",
+    url: "arizu/music/MONTAGEM-HIKARI-JUMPSTYLE-SUPER-SLOWED-REVERB-HAIMIYA-MIO_009_vbr.mp3",
+    cover: "arizu/music/hoshino ghost.jpg"
+  },
+  {
+    type: "audio",
+    name: "Fever-Funk",
+    platform: "ARIZ MUSIC",
+    url: "arizu/music/Fever-Funk-KPHK-Super-Slowed-Alya_011_vbr.mp3",
+    cover: "arizu/music/♡.jpg"
+  },
+   {
+    type: "audio",
+    name: "𝙉𝙖𝙠𝙖𝙢𝙖-𝘿𝙄𝘼-𝘿𝙀𝙇Í𝘾𝙄𝘼-𝙎𝙡𝙤𝙬𝙚𝙙",
+    platform: "ARIZ MUSIC",
+    url: "arizu/music/𝙉𝙖𝙠𝙖𝙢𝙖-𝘿𝙄𝘼-𝘿𝙀𝙇Í𝘾𝙄𝘼-𝙎𝙡𝙤𝙬𝙚𝙙-８Ｄ-𝘼𝙣𝙞𝙢𝙚𝙀𝙙𝙞𝙩-𝙭-𝙔𝙪_010_vbr.mp3",
+    cover: "arizu/music/1102467183809820607.jpg"
+  },
+  {
+    type: "audio",
+    name: "𝙆𝙇𝙔𝙉-𝙎𝙪𝙥𝙚𝙧-𝙎𝙡𝙤𝙬𝙚𝙙",
+    platform: "ARIZ MUSIC",
+    url: "arizu/music/𝙆𝙇𝙔𝙉-𝙎𝙪𝙥𝙚𝙧-𝙎𝙡𝙤𝙬𝙚𝙙-𝙏𝙞𝙠𝙏𝙤𝙠-𝙀𝙙𝙞𝙩-𝙭-𝙀𝙡𝙖𝙞𝙣𝙖_009_vbr.mp3",
+    cover: "arizu/music/867435578217609502.jpg"
+  },
+  {
+    type: "audio",
+    name: "MONTAGEM-LUNAR-CELESTIA-1-0",
+    platform: "ARIZ MUSIC",
+    url: "arizu/music/MONTAGEM-LUNAR-CELESTIA-1-0-TOKYOPHILE-TIKTOK-VERSION_010_vbr (1).mp3",
+    cover: "arizu/music/948148527792202082.jpg"
+  },
+  {
+    type: "audio",
+    name: "Ai-Đưa-Em-Về-X-MIO-HAIMIYA-SUPER-SLOWED-REVERB-PHONK-FUNK",
+    platform: "ARIZ MUSIC",
+    url: "arizu/music/Ai-Đưa-Em-Về-X-MIO-HAIMIYA-SUPER-SLOWED-REVERB-PHONK-FUNK-EDIT_009_vbr.mp3",
+    cover: "arizu/music/913386368202912556.jpg"
+  },
 ];
 
 // DANH SÁCH PHÁT CỦA NGƯỜI DÙNG
