@@ -112,7 +112,7 @@ const defaultSongs = [
     name: " MONTAGEM-HIKARI-JUMPSTYLE-SUPER-SLOWED ",
     platform: "ARIZ MUSIC",
     url: "arizu/music/MONTAGEM-HIKARI-JUMPSTYLE-SUPER-SLOWED-REVERB-HAIMIYA-MIO_009_vbr.mp3",
-    cover: "arizu/music/❤️ #블루아카이브#블루아카#BlueArchive#ブルアカ #ブルーアーカイブ#anime.jpg"
+    cover: "arizu/music/hoshino.ghost.jpg"
   },
   {
     type: "audio",
