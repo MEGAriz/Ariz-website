@@ -121,12 +121,12 @@ const defaultSongs = [
     url: "arizu/music/Fever-Funk-KPHK-Super-Slowed-Alya_011_vbr.mp3",
     cover: "arizu/music/♡.jpg"
   },
-   {
+  {
     type: "audio",
     name: "𝙉𝙖𝙠𝙖𝙢𝙖-𝘿𝙄𝘼-𝘿𝙀𝙇Í𝘾𝙄𝘼-𝙎𝙡𝙤𝙬𝙚𝙙",
     platform: "ARIZ MUSIC",
     url: "arizu/music/𝙉𝙖𝙠𝙖𝙢𝙖-𝘿𝙄𝘼-𝘿𝙀𝙇Í𝘾𝙄𝘼-𝙎𝙡𝙤𝙬𝙚𝙙-８Ｄ-𝘼𝙣𝙞𝙢𝙚𝙀𝙙𝙞𝙩-𝙭-𝙔𝙪_010_vbr.mp3",
-    cover: "arizu/music/1102467183809820607.jpg"
+    cover: "arizu/music/Ảnh chụp màn hình (506).png"
   },
   {
     type: "audio",
@@ -142,12 +142,12 @@ const defaultSongs = [
     url: "arizu/music/MONTAGEM-LUNAR-CELESTIA-1-0-TOKYOPHILE-TIKTOK-VERSION_010_vbr (1).mp3",
     cover: "arizu/music/948148527792202082.jpg"
   },
-  {
+ {
     type: "audio",
     name: "Ai-Đưa-Em-Về-X-MIO-HAIMIYA-SUPER-SLOWED-REVERB-PHONK-FUNK",
     platform: "ARIZ MUSIC",
     url: "arizu/music/Ai-Đưa-Em-Về-X-MIO-HAIMIYA-SUPER-SLOWED-REVERB-PHONK-FUNK-EDIT_009_vbr.mp3",
-    cover: "arizu/music/913386368202912556.jpg"
+    cover: "arizu/music/Ảnh chụp màn hình (510).png"
   },
 ];
 
