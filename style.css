@@ -1851,3 +1851,24 @@ header .logo {
     align-items: center;
     gap: 15px;
 }
+/* CAN GIUA PHAN ARIZ INTERNET */
+#link .tag,
+#link .section-tag,
+#link .section-label {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 auto 15px !important;
+    transform: none !important;
+}
+
+/* CAN GIUA TIEU DE VA NOI DUNG */
+#link {
+    text-align: center;
+}
+
+#link h2,
+#link h3 {
+    text-align: center;
+}
