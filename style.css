@@ -1851,4 +1851,23 @@ header .logo {
     align-items: center;
     gap: 15px;
 }
+/* CAN GIUA ARIZ INTERNET */
+.search-description {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: 900px;
+    margin: 0 auto 30px !important;
+    padding: 20px 10px;
+    text-align: center !important;
+    transform: none !important;
+    box-sizing: border-box;
+}
+
+.search-description h3,
+.search-description p {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
 
